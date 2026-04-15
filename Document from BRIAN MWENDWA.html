@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deriv Sniper KE</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #000;
+    color: #fff;
+    text-align: center;
+}
+
+/* HEADER */
+header {
+    padding: 20px;
+}
+.logo {
+    max-width: 300px;
+}
+h1 {
+    color: red;
+    margin: 10px 0;
+}
+
+/* BUTTONS */
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 15px 25px;
+    background: red;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+.btn:hover {
+    background: #ff4d4d;
+}
+
+/* SECTION */
+section {
+    padding: 25px;
+}
+
+/* CARDS */
+.card {
+    background: #111;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* VIP BOX */
+.vip {
+    background: #1a0000;
+    border: 1px solid red;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* FLOATING WHATSAPP */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+/* POPUP */
+#popup {
+    position: fixed;
+    bottom: 80px;
+    left: 20px;
+    background: #111;
+    padding: 10px 15px;
+    border-radius: 8px;
+    display: none;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo.png" class="logo">
+    <h1>DERIV SNIPER KE</h1>
+    <p>Precision Trading. Sniper Entries. Real Profits.</p>
+</header>
+
+<section>
+    <a href="https://track.deriv.com/_A2H9akVlzgdMjdsyM5hasGNd7ZgqdRLk/1/" target="_blank" class="btn">
+        ?? Join Deriv Now
+    </a>
+
+    <a href="https://wa.me/254748425107?text=Hi%20I%20want%20to%20join%20Deriv%20Sniper%20KE" target="_blank" class="btn">
+        ?? Chat on WhatsApp
+    </a>
+</section>
+
+<section>
+    <div class="card">
+        <h2>?? Live Signals</h2>
+        <p>High-accuracy sniper entries daily.</p>
+    </div>
+
+    <div class="card">
+        <h2>?? Winning Strategies</h2>
+        <p>Learn proven setups used by professionals.</p>
+    </div>
+
+    <div class="card">
+        <h2>?? Copy Trading</h2>
+        <p>Earn while we trade for you automatically.</p>
+    </div>
+</section>
+
+<section class="vip">
+    <h2>?? VIP SIGNALS</h2>
+    <p>Unlock premium trades & mentorship</p>
+    <p>KES 500 Weekly | KES 1500 Monthly</p>
+
+    <a href="https://wa.me/254748425107?text=I%20want%20VIP%20signals" class="btn">
+        ?? Join VIP Now
+    </a>
+</section>
+
+<section>
+    <h2>Why Choose Us?</h2>
+    <p>? High Accuracy</p>
+    <p>? Beginner Friendly</p>
+    <p>? Daily Opportunities</p>
+</section>
+
+<footer>
+    <p>?? WhatsApp: 0748425107</p>
+    <p>© 2026 Deriv Sniper KE | All Rights Reserved</p>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/254748425107" class="whatsapp">??</a>
+
+<!-- LIVE POPUP -->
+<div id="popup"></div>
+
+<script>
+const messages = [
+"Someone just made $120 ??",
+"New trader joined ??",
+"Profit alert: $75 won ??",
+"VIP member just hit $200 ??",
+"New signup just now ??"
+];
+
+function showPopup() {
+    const popup = document.getElementById("popup");
+    popup.innerText = messages[Math.floor(Math.random() * messages.length)];
+    popup.style.display = "block";
+
+    setTimeout(() => {
+        popup.style.display = "none";
+    }, 4000);
+}
+
+setInterval(showPopup, 7000);
+</script>
+
+</body>
+</html>
